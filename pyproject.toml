@@ -127,7 +127,7 @@ ml-router = [
 # Qdrant vector store come in transitively via mem0ai's own extras.
 mem0 = ["mem0ai>=0.1.70,<3.0"]
 document-extras = [
-    "weasyprint>=60.0,<69.0",
+    "weasyprint>=60.0,<71.0",
 ]
 
 [project.scripts]
